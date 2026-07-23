@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music by Decades</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🎵 Music by Decades</h1>
+
+    <div class="contenedor">
+
+        <h2>Elegí un país</h2>
+
+        <button onclick="elegirPais('argentina')">🇦🇷 Argentina</button>
+        <button onclick="elegirPais('espana')">🇪🇸 España</button>
+
+        <div id="decadas" style="display:none;">
+
+            <h2>Elegí una década</h2>
+
+            <button onclick="abrirPlaylist('2000s')">2000s</button>
+            <button onclick="abrirPlaylist('2010s')">2010s</button>
+            <button onclick="abrirPlaylist('2020s')">2020s</button>
+
+        </div>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
